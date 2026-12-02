@@ -1,7 +1,21 @@
 # SEO — Status Summary & Handoff
 
 Starting point for the next session, which will turn this into a long-term SEO plan.
-Last updated: 2026-10-28 (branch `feat/cekmekoy-seo-pages`).
+Last updated: 2026-12-02 (branch `feat/gitar-seo-pages`).
+
+## Third brief: gitar / elektro gitar pages (2026-12-02)
+
+- 2 articles, one for each keyword order: `/cekmekoy-gitar-elektro-gitar-dersi` and
+  `/gitar-elektro-gitar-dersi-cekmekoy` (12 article pages total). Same rules as before:
+  verbatim text, H1 → H2…H6 → H6, sitemap only, meta descriptions still need SEO review.
+- Besides the 8 keyword mentions, these briefs also bold some definition sentences
+  (e.g. "Gitar eğitimi yalnızca akor ezberlemek değildir."). Those are `<strong>` too.
+- One paragraph in the Çekmeköy-first brief is italic. Italic isn't rendered, because
+  the article format only supports bold.
+- Only edit: removed a stray "3. " prefix from the 3rd heading of
+  `/gitar-elektro-gitar-dersi-cekmekoy`. It came from the brief's numbering, and the user
+  approved removing it.
+- The two pages target the same query, so the cannibalization risk below applies to them too.
 
 ## Second brief: Çekmeköy-first pages (2026-10-28)
 
