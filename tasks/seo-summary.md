@@ -12,9 +12,9 @@ Last updated: 2026-12-02 (branch `feat/gitar-seo-pages`).
   (e.g. "Gitar eğitimi yalnızca akor ezberlemek değildir."). Those are `<strong>` too.
 - One paragraph in the Çekmeköy-first brief is italic. Italic isn't rendered, because
   the article format only supports bold.
-- The 3rd heading of `/gitar-elektro-gitar-dersi-cekmekoy` starts with "3. ", which looks
-  like a leftover from the brief's numbering. It is kept verbatim until the SEO manager
-  confirms.
+- Only edit: removed a stray "3. " prefix from the 3rd heading of
+  `/gitar-elektro-gitar-dersi-cekmekoy`. It came from the brief's numbering, and the user
+  approved removing it.
 - The two pages target the same query, so the cannibalization risk below applies to them too.
 
 ## Second brief: Çekmeköy-first pages (2026-10-28)

@@ -879,7 +879,7 @@ export const articles: Article[] = [
         ],
       },
       {
-        heading: "3. Gitar / Elektro Gitar Dersi Çekmeköy Eğitiminde Elektro Gitarın Kendine Özgü Dünyası",
+        heading: "Gitar / Elektro Gitar Dersi Çekmeköy Eğitiminde Elektro Gitarın Kendine Özgü Dünyası",
         paragraphs: [
           "Elektro gitar denildiğinde akla genellikle rock müzik, güçlü gitar soloları ve sahne performansları gelir. Ancak elektro gitarın kullanım alanı bunlarla sınırlı değildir. Blues, jazz, pop, funk ve alternatif müzik gibi farklı türlerde de elektro gitarın önemli bir yeri vardır.",
           "Elektro gitar tellerin titreşimini manyetikler aracılığıyla elektrik sinyaline dönüştüren ve genellikle bir amfi yardımıyla seslendiren telli bir enstrümandır. Bu yapısı sayesinde klasik ve akustik gitardan farklı ses karakterleri elde edilmesine olanak tanır.",
